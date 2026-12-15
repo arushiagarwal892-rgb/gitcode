@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0169-majority-element) |
 | [0274-h-index](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0274-h-index) |
 | [0349-intersection-of-two-arrays](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0349-intersection-of-two-arrays) |
 | [0645-set-mismatch](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0645-set-mismatch) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0041-first-missing-positive) |
 | [0136-single-number](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0169-majority-element](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0169-majority-element) |
 | [0274-h-index](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0274-h-index) |
 | [0349-intersection-of-two-arrays](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0349-intersection-of-two-arrays) |
 | [0409-longest-palindrome](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0409-longest-palindrome) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -162,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0169-majority-element) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Two Pointers
@@ -253,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0169-majority-element](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0169-majority-element) |
 ## Stack
 |  |
 | ------- |
@@ -282,4 +287,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0409-longest-palindrome](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0409-longest-palindrome) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
