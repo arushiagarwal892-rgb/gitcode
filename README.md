@@ -90,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0187-repeated-dna-sequences](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0187-repeated-dna-sequences) |
+| [0205-isomorphic-strings](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0344-reverse-string) |
@@ -137,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0160-intersection-of-two-linked-lists](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0187-repeated-dna-sequences) |
+| [0205-isomorphic-strings](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0349-intersection-of-two-arrays) |
