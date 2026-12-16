@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0027-remove-element](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0027-remove-element) |
 | [0041-first-missing-positive](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0041-first-missing-positive) |
+| [0073-set-matrix-zeroes](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0073-set-matrix-zeroes) |
 | [0136-single-number](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0169-majority-element) |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0041-first-missing-positive](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0041-first-missing-positive) |
+| [0073-set-matrix-zeroes](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0073-set-matrix-zeroes) |
 | [0141-linked-list-cycle](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0160-intersection-of-two-linked-lists) |
@@ -337,4 +339,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0017-letter-combinations-of-a-phone-number) |
+## Matrix
+|  |
+| ------- |
+| [0073-set-matrix-zeroes](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0073-set-matrix-zeroes) |
 <!---LeetCode Topics End-->
