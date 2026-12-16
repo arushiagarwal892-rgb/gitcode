@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0242-valid-anagram) |
 | [0274-h-index](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0274-h-index) |
 | [0349-intersection-of-two-arrays](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0349-intersection-of-two-arrays) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0217-contains-duplicate) |
 | [0274-h-index](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0274-h-index) |
 | [0349-intersection-of-two-arrays](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0349-intersection-of-two-arrays) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -143,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0187-repeated-dna-sequences) |
 | [0205-isomorphic-strings](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0205-isomorphic-strings) |
+| [0217-contains-duplicate](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0349-intersection-of-two-arrays) |
