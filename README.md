@@ -111,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0409-longest-palindrome) |
+| [0771-jewels-and-stones](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0771-jewels-and-stones) |
 | [1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/1404-number-of-steps-to-reduce-a-number-in-binary-representation-to-one) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0575-distribute-candies](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0575-distribute-candies) |
 | [0645-set-mismatch](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0645-set-mismatch) |
+| [0771-jewels-and-stones](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0771-jewels-and-stones) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2032-two-out-of-three](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/2032-two-out-of-three) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
