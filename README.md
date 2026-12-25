@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0258-add-digits) |
+| [0319-bulb-switcher](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0342-power-of-four) |
 | [0390-elimination-game](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0390-elimination-game) |
@@ -386,4 +387,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0128-longest-consecutive-sequence) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
