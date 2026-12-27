@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2778-sum-of-squares-of-special-elements](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3842-toggle-light-bulbs](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3842-toggle-light-bulbs) |
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2032-two-out-of-three](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/2032-two-out-of-three) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3842-toggle-light-bulbs](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3842-toggle-light-bulbs) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
@@ -221,6 +223,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0387-first-unique-character-in-a-string) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Two Pointers
