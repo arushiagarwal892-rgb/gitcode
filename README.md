@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0495-teemo-attacking](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0495-teemo-attacking) |
+| [0560-subarray-sum-equals-k](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0575-distribute-candies) |
 | [0643-maximum-average-subarray-i](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0645-set-mismatch) |
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0560-subarray-sum-equals-k](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0560-subarray-sum-equals-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/1004-max-consecutive-ones-iii) |
 | [3903-smallest-stable-index-i](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3903-smallest-stable-index-i) |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/3969-valid-subarrays-with-matching-sum-digits-i) |
@@ -183,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0389-find-the-difference) |
 | [0409-longest-palindrome](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0409-longest-palindrome) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0560-subarray-sum-equals-k](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0575-distribute-candies) |
 | [0645-set-mismatch](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0645-set-mismatch) |
 | [0771-jewels-and-stones](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0771-jewels-and-stones) |
