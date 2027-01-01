@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0575-distribute-candies](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0575-distribute-candies) |
 | [0643-maximum-average-subarray-i](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0645-set-mismatch) |
+| [0704-binary-search](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0704-binary-search) |
 | [0877-stone-game](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0877-stone-game) |
 | [1004-max-consecutive-ones-iii](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -290,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0349-intersection-of-two-arrays](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0704-binary-search](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/arushiagarwal892-rgb/gitcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Geometry
 |  |
